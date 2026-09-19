@@ -2,9 +2,11 @@
   "type": "content",
   "modid": "fagothic",
   "name": "Forgotten Armory Gothic",
-  "authors": [
-    "AladarCZ"
-  ],
-  "description": "Mod adding multiple current armor variations in Gothic plate style",
-  "version": "1.3.1"
+  "authors": ["AladarCZ"],
+  "description": "Mod adding multiple iron and beyond plate armor variations inspired by Gothic style",
+  "version": "2.1.0",
+  "dependencies": {
+    "facore": "1.1.0",
+    "attributerenderinglibrary": "3.2.0"
+  }
 }
